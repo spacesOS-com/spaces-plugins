@@ -1,0 +1,16 @@
+{
+  "name": "spaces",
+  "displayName": "Spaces",
+  "version": "1.0.0",
+  "description": "Read and answer your Instagram, WhatsApp, LinkedIn, Facebook Messenger and Telegram messages, and post and reply to comments, inside safe limits per platform. Sign in with your Spaces account; no API key needed.",
+  "author": { "name": "Spaces", "email": "barot@spacesos.com", "url": "https://www.spacesos.com" },
+  "homepage": "https://www.spacesos.com/claude",
+  "repository": "https://github.com/spacesOS-com/spaces-plugins",
+  "license": "MIT",
+  "keywords": ["instagram", "whatsapp", "linkedin", "messenger", "telegram", "inbox", "dm", "social"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.spacesos.com/llms.txt",
+  "supportUrl": "https://www.spacesos.com/support",
+  "privacyPolicyUrl": "https://www.spacesos.com/privacy",
+  "termsOfServiceUrl": "https://www.spacesos.com/terms"
+}

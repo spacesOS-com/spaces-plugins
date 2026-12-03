@@ -1,0 +1,12 @@
+{
+  "name": "spaces",
+  "owner": { "name": "Spaces", "email": "barot@spacesos.com", "url": "https://www.spacesos.com" },
+  "metadata": { "description": "The official Spaces plugin: your AI agent reads and answers your Instagram, WhatsApp, LinkedIn, Facebook Messenger and Telegram messages, inside safe limits." },
+  "plugins": [
+    {
+      "name": "spaces",
+      "source": "./plugins/spaces",
+      "description": "Read and answer your Instagram, WhatsApp, LinkedIn, Facebook Messenger and Telegram messages, and post and reply to comments, inside safe limits."
+    }
+  ]
+}
