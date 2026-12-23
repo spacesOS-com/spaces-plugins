@@ -1,0 +1,13 @@
+{
+  "name": "spaces",
+  "description": "Your AI answers Instagram, WhatsApp, LinkedIn, Facebook, Telegram, Signal, LINE and KakaoTalk DMs. Sign in with your Spaces account; no API key needed.",
+  "version": "1.1.0",
+  "author": { "name": "Spaces", "email": "barot@spacesos.com" },
+  "homepage": "https://www.spacesos.com/agents/cursor",
+  "repository": "https://github.com/spacesOS-com/spaces-plugins",
+  "license": "MIT",
+  "keywords": ["inbox", "dm", "linkedin", "instagram", "whatsapp", "messenger", "telegram", "signal", "line", "kakaotalk", "customer-support"],
+  "logo": "logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
