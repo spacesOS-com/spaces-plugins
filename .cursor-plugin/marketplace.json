@@ -1,0 +1,12 @@
+{
+  "name": "spaces",
+  "owner": { "name": "Spaces", "email": "barot@spacesos.com" },
+  "metadata": { "description": "The official Spaces plugin for Grok Build (formerly Cursor): your AI agent reads and answers your Instagram, WhatsApp, LinkedIn, Facebook, Telegram and Signal messages, with LINE and KakaoTalk in beta, inside safe limits." },
+  "plugins": [
+    {
+      "name": "spaces",
+      "source": "plugins/spaces",
+      "description": "Your AI answers Instagram, WhatsApp, LinkedIn, Facebook, Telegram, Signal, LINE and KakaoTalk DMs."
+    }
+  ]
+}
